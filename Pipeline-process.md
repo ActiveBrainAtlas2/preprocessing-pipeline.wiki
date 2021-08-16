@@ -47,7 +47,7 @@
     1. View a few of the files in DKXX/preps/CH1/thumbnail_cleaned.
     1. full resolution on ratto one channel takes 863 minutes. When it is finished, check file count
    and make sure there are no small files, especially with high resolution.
-1. Run: `python create_elastix.py --animal DKXX`
+1. Run: `python simple_registration.py --animal DKXX`
     1. This will create the DKXX/preps/elastix directory and a subdirectory for each file pair.
     1. The elastix dir will be used to align the other channels and the full resoltions.
 1. Run: `python create_alignment.py --animal DKXX --channel 1`
