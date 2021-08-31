@@ -15,7 +15,7 @@
     1. Create png files for channel 1.
     1. Repeat process for the other 2 channels when ready.
     1. Muralis 40 jobs.  This step is handled by java so parallelization is good.
-1. Run `tif2jp2.sh DKXX` in programming/pipeline_utility/registration. This script runs Matlab so you must have a license. This will create jp2 files which CSHL uses.
+1. Run `tif2jp2.sh DKXX` in programming/pipeline_utility/src/scripts. This script runs Matlab so you must have a license. Look on blink.ucsd.edu for licensing. Currently I can only get matlab to run on muralis. I think ratto needs to be upgraded to Ubuntu 20.04 and that should be ok, but until then, run matlab on muralis. The script looks for files in the CHX/full dir and puts them in the CHX/jp2 directory. This directory is on birdstore and is not accessible by CSHL. The jp2 directory needs to be moved to ratto in the /data2/dklabs_dropbox/UCSD_to_from_CSHL folder. Log onto dropbox and make sure you can see the files there and then tell CSHL the files are ready.
 1. Have someone confirm the status of each slide in: https://activebrainatlas.ucsd.edu/activebrainatlas/admin
     1. After logging in, go to the Slides link in the Brain category.
     1. Enter the animal name in the search box.
