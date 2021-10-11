@@ -10,3 +10,4 @@
         1. python-bioformats==4.0.5
         1. numpy==1.21.0
         1. python-javabridge==4.0.3
+1. NOTE! numpy==1.21.0 does not work with the task-queue, igneous downsampling. You must use numpy==1.19.3
