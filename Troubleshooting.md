@@ -10,4 +10,5 @@
         1. python-bioformats==4.0.5
         1. numpy==1.21.0
         1. python-javabridge==4.0.3
-1. NOTE! numpy==1.21.0 does not work with the task-queue, igneous downsampling. You must use numpy==1.19.3
+        1. igneous-pipeline==0.8.2 (as of Oct 2021)
+1. NOTE! numpy==1.21.0 does not work with the earlier versions of igneous-pipeline. (below 0.1.0)
