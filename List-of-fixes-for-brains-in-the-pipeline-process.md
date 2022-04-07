@@ -1,4 +1,15 @@
 ## List of fixes for brains in the pipeline process
+# DK37
+# There is a big shift between 232 and 232. 232.tif needs to be pushed down
+1. get size of preceding image with: `identify 231.tif` is 27885x50024+0+0 16-bit Grayscale Gray
+1. push tissue down the image with: `convert 232.tif -background black -gravity South -extent 27885x50024 tiff64:232.out.tif`
+1. mv preps/full/232.tif to someplace in your home directory
+1. delete existing 232.tif from the DK37/preps/* directories
+1. mv preps/full/232.out.tif to preps/full/232.tif
+1. delete the entries in the elastix_transformation and file_log tables.
+1. rerun the pipeline 
+
+1. There is a big shift between 231 and 232. 232.tif needs to be adjusted south.
 # DK61
 1. 226 needs fixing. Do this: 
     1. make a backup of CH1/full/226.tif
