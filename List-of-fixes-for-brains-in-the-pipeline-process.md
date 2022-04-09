@@ -38,3 +38,5 @@
 1. Clean dot on 360 lower right - done
 1. Clean white arc on 438 upper right - done
 
+# DK73
+1. 196.tif -> 223.tif needs to be rotated 180 degrees clockwise
