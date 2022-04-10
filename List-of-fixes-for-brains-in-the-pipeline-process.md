@@ -39,4 +39,10 @@
 1. Clean white arc on 438 upper right - done
 
 # DK73
-1. 196.tif -> 223.tif needs to be rotated 180 degrees clockwise
+1. 196.tif -> 243.tif needs to be rotated 180 degrees clockwise
+1. 187.tif needs to be pushed south
+1. 195.tif needs to be replaced with 194
+1. 216 -> 222 need to be replaced with 195
+1. 223 needs to be replaced with 224
+1. 236 -> 242 needs to be replaced with 235
+1. 223.tif needs to be replaced
