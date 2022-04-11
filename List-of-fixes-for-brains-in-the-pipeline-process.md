@@ -40,9 +40,9 @@
 
 # DK73
 1. 196.tif -> 243.tif needs to be rotated 180 degrees clockwise
+1. 187.tif needs to be pushed south: convert 187.tif -background black -gravity South -extent 33287x58966 tiff64:187.out.tif
 1. 188.tif needs to be replaced with 189.tif
-1. 195.tif needs to be replaced with 194
-1. 216 -> 222 need to be replaced with 195
-1. 223 needs to be replaced with 224
-1. 236 -> 242 needs to be replaced with 235
-1. 223.tif needs to be replaced
+1. 195.tif needs to be replaced with 194.tif
+1. 216, 217, 218, 219 need to be replaced with 215 
+1. 220, 221, 222, 223 need to be replaced with 224 
+1. 236, 237, 238, 239, 240, 241, 242  needs to be replaced with 235
