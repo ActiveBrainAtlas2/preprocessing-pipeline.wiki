@@ -39,10 +39,16 @@
 1. Clean white arc on 438 upper right - done
 
 # DK73
-1. 196.tif -> 243.tif needs to be rotated 180 degrees clockwise
-1. 187.tif, 188.tif needs to be replaced with 189.tif
-1. 195.tif needs to be replaced with 194.tif
-1. 199.tif needs to be replaced with 200.tif
-1. 216, 217, 218, 219 need to be replaced with 215 
-1. 220, 221, 222, 223 need to be replaced with 224 
-1. 236, 237, 238, 239, 240, 241, 242  needs to be replaced with 235
+1. 191.tif is all bad tissue, cp 190.tif to 191.tif
+1. 192 -> 224 need to be rotated 180 degrees
+   1. in the full dir:
+<code>
+for i in 192.tif 193.tif 194.tif 195.tif 196.tif 197.tif 198.tif 199.tif 2*.tif
+do
+cp -vf $i ../unflipped/
+done
+</code>
+   1. in all full, thumbnail, normalized, masks/thumbnail_colored
+<code>
+for i in 192.tif 193.tif 194.tif 195.tif 196.tif 197.tif 198.tif 199.tif 2*.tif; do convert $i -rotate 180 -compress lzw $i; echo "did $i";done
+</code>
