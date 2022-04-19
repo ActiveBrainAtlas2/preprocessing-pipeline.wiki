@@ -42,12 +42,12 @@
 1. 191.tif is all bad tissue, cp 190.tif to 191.tif
 1. 192 -> 224 need to be rotated 180 degrees
    1. in the full dir:
-<code>
+<pre>
 for i in 192.tif 193.tif 194.tif 195.tif 196.tif 197.tif 198.tif 199.tif 2*.tif
 do
 cp -vf $i ../unflipped/
 done
-</code>
+</pre>
    1. in all full, thumbnail, normalized, masks/thumbnail_colored
 <code>
 for i in 192.tif 193.tif 194.tif 195.tif 196.tif 197.tif 198.tif 199.tif 2*.tif; do convert $i -rotate 180 -compress lzw $i; echo "did $i";done
