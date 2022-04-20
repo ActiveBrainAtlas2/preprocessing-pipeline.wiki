@@ -39,17 +39,27 @@
 1. Clean white arc on 438 upper right - done
 
 # DK73
-1. 119.tif is missing some tissue in the upper part, this is messing up the alignment process. When saving in GIMP, export as, make sure save thumbnail is NOT checked.
-1. 191.tif is all bad tissue, cp 190.tif to 191.tif
-1. 192 -> 224 need to be rotated 180 degrees
-   1. in the full dir:
-<pre>
-for i in 192.tif 193.tif 194.tif 195.tif 196.tif 197.tif 198.tif 199.tif 2*.tif
-do
-cp -vf $i ../unflipped/
-done
-</pre>
-   1. in all full, thumbnail, normalized, masks/thumbnail_colored
-<code>
-for i in 192.tif 193.tif 194.tif 195.tif 196.tif 197.tif 198.tif 199.tif 2*.tif; do convert $i -rotate 180 -compress lzw $i; echo "did $i";done
-</code>
+1. Note: When saving in GIMP, export as, make sure 
+save thumbnail is NOT checked. Exporting in GIMP kept failing, I had to save the file with scipy io.imsave
+1. The following sections are missing tissue near the dorsal portion of the brain
+1. 055.tif 
+1. 073.tif 
+1. 074.tif 
+1. 075.tif 
+1. 079.tif 
+1. 080.tif 
+1. 081.tif 
+1. 083.tif 
+1. 087.tif 
+1. 091.tif 
+1. 099.tif 
+1. 103.tif
+1. 107.tif
+1. 111.tif
+1. 115.tif
+1. 116.tif
+1. 117.tif
+1. 118.tif
+1. 119.tif
+1. 120.tif
+1. 123.tif
