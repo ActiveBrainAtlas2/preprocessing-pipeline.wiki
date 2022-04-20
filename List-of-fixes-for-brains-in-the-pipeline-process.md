@@ -61,5 +61,5 @@ save thumbnail is NOT checked. Exporting in GIMP kept failing, I had to save the
 1. 117.tif
 1. 118.tif
 1. 119.tif
-1. 120.tif
+1. 120.tif This section is useless. I'm copying 119 to 120
 1. 123.tif
