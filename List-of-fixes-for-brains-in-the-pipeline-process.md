@@ -39,6 +39,7 @@
 1. Clean white arc on 438 upper right - done
 
 # DK73
+1. 119.tif is missing some tissue in the upper part, this is messing up the alignment process. When saving in GIMP, export as, make sure save thumbnail is NOT checked.
 1. 191.tif is all bad tissue, cp 190.tif to 191.tif
 1. 192 -> 224 need to be rotated 180 degrees
    1. in the full dir:
