@@ -1,5 +1,6 @@
 ## List of fixes for brains in the pipeline process
 # DK78
+1. 181.tif is no good. I tried all the steps below, but it is no good. I am copying 182.tif to 181.tif
 1. File 181.tif got lopped off near the middle of the brain near the cerebellum. Some space needs to be added to the bottom
 1. Edit 181.tif -> /net/birdstore/Active_Atlas_Data/data_root/pipeline_data/DK78/tif/DK78_slide053_2022_05_25_axion2_S2_C1.tif
 1. Find a good size between 180 and 182 for the height as 181 needs to be taller.
