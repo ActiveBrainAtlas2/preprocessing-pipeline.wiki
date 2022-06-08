@@ -1,4 +1,17 @@
 ## List of fixes for brains in the pipeline process
+# DK78
+1. File 181.tif got lopped off near the middle of the brain near the cerebellum. Some space needs to be added to the bottom
+1. Edit 181.tif -> /net/birdstore/Active_Atlas_Data/data_root/pipeline_data/DK78/tif/DK78_slide053_2022_05_25_axion2_S2_C1.tif
+1. Find a good size between 180 and 182 for the height as 181 needs to be taller.
+<pre>
+identify DK78_slide053_2022_05_25_axion2_S1_C1.tif DK78_slide053_2022_05_25_axion2_S3_C1.tif
+DK78_slide053_2022_05_25_axion2_S1_C1.tif TIFF64 29573x53436 29573x53436+0+0 16-bit Grayscale Gray 2.68423GiB 0.000u 0:00.000
+DK78_slide053_2022_05_25_axion2_S3_C1.tif TIFF64 29575x57109 29575x57109+0+0 16-bit Grayscale Gray 2.68576GiB 0.000u 0:00.000
+</pre>
+1. That convert operation needs to be done on all 3 channels.
+1. convert DK78_slide053_2022_05_25_axion2_S2_C1.tif -background black -gravity North -extent 27730x56000  tiff64:181.out.tif
+1. rm all but symbolic link to the full res version: find . -name 181.tif -exec rm -vi {} \;
+
 # DK37
 1. There is a big shift between 232 and 232. 232.tif needs to be pushed down
     1. get size of preceding image with: `identify 231.tif` is 27885x50024+0+0 16-bit Grayscale Gray
