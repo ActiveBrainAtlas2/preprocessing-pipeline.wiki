@@ -1,4 +1,6 @@
 ## List of fixes for brains in the pipeline process
+# DK79
+1. 006.tif has the cerebellum truncated and needs to have some fake cerebellum inserted to pad. We'll need to add some extra space on the bottom of the image to do this.
 # DK78
 1. 114.tif is pretty lousy and screws up the alignment.
 1. 181.tif is no good. I tried all the steps below, but it is no good. I am copying 182.tif to 181.tif
