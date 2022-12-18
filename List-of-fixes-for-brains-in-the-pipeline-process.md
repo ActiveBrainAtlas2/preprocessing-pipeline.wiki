@@ -1,4 +1,11 @@
 ## List of fixes for brains in the pipeline process
+# DK52
+1. RFP (Channel 2) has a list of wrong slides
+1. Need to:
+   1. Backup V2 of elastix transformation on Basalis
+   1. Delete V2 of elastix transformation in DB
+   1. Redo elastix transformation on original image stack to get original transformations
+   1. Create new neuroglancer version with CH1 and see how it compares to the original version.
 # DK79
 1. 006.tif has the cerebellum truncated needs to be replaced with 005.tif, cp -vf 005.tif 006.tif for all channels.
 # DK78
