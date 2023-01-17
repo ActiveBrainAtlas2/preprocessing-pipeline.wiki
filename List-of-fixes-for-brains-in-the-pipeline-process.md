@@ -1,4 +1,7 @@
 ## List of fixes for brains in the pipeline process
+# TIF files that the aicsimageio library had trouble extracting
+1. DK52
+    1. CH2/340.tif DK52_slide086_2020_03_02_8260_S2_C2.tif - worked, just needed to be redone
 # DK52
 1. RFP (Channel 2) has a list of wrong slides
 1. Need to:
